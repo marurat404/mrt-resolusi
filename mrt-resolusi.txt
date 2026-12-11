@@ -2,3 +2,4 @@ MRT RESOLUSI
 - Konsisten belajar AI
 - Mulai dari belajar github
 - Mengikuti botcamp
+- belajar web/aplikasi bukan dari app script tapi dari bahasa programming
